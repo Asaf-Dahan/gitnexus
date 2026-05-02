@@ -80,7 +80,7 @@
     "tree-sitter-rust": "^0.21.0",
     "tree-sitter-typescript": "^0.21.0",
     "tslib": "^2.8.1",
-    "uuid": "^13.0.0"
+    "uuid": "^14.0.0"
   },
   "optionalDependencies": {
     "tree-sitter-cobol": "^0.0.1",
